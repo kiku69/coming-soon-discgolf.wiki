@@ -6,7 +6,7 @@ Grupiliikmed ja tegevused rühma kaupa:
 
  - Kristofer Mere - Juhendaja, klient
 
-### TAk-24
+### TAK-24
 
  - Jasper Jakob Uisk - Juhendaja, disain, kood
 
