@@ -30,4 +30,11 @@ Grupiliikmed ja tegevused rühma kaupa:
 
 ![IMG_0546](https://github.com/user-attachments/assets/0516de6a-a9f8-4d44-b19c-0dc1831b5aab)
 
+### Päev 2
+- Figma jätkamine
+- Koodi jätkamine
+
+![IMG_0547](https://github.com/user-attachments/assets/0e2f89cc-cda2-439f-8e18-3dfd5b4fb836)
+
+
 
