@@ -1,4 +1,4 @@
-# Grupp 3
+# Grupp d
 
 Grupiliikmed ja tegevused rühma kaupa:
 
@@ -35,6 +35,18 @@ Grupiliikmed ja tegevused rühma kaupa:
 - Koodi jätkamine
 
 ![IMG_0547](https://github.com/user-attachments/assets/0e2f89cc-cda2-439f-8e18-3dfd5b4fb836)
+
+### Päev 3
+- Lõpetasime figma
+- Lõpetasime koodi
+
+![IMG_0551](https://github.com/user-attachments/assets/17d96aa1-d075-4d06-a53d-6df98823f39b)
+
+### Keiro
+
+![IMG_0549](https://github.com/user-attachments/assets/ee53dc1e-a21d-477e-852a-41725291412a)
+
+
 
 
 
